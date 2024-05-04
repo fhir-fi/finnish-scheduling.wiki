@@ -1,0 +1,1 @@
+May 5, 2024, I changed the default branch from `main` to `master`. This makes the repo consistent with other IG repos of HL7 Finland. I noticed the need for this as the link to the license did not work in version 0.2.0. (mrinnetmaki)
