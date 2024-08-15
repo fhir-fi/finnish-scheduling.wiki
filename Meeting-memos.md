@@ -7,7 +7,7 @@ When we have something to record from our weekly office hours meetings, we recor
 ### Appointment.status
 
 Aiemmassa soveltamisoppaassa Appointment.status on määritelty koodeilla
-`suunniteltu | tilattu | varattu | peruttu | siirretty | alkanut` | toteutunut | ehdotettu | saapumatta`
+`suunniteltu | tilattu | varattu | peruttu | siirretty | alkanut | toteutunut | ehdotettu | saapumatta`
 vaikka FHIR-määrittely vaatii käyttämään koodeja
 `proposed | pending | booked | arrived | fulfilled | cancelled | noshow | entered-in-error | checked-in | waitlist`.
 
