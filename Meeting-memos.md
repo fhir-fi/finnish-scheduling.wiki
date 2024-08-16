@@ -61,7 +61,8 @@ Arto:
 > Hilmo ja avohilmo vaativat omien koodiensa käyttöä ja tätä vaaditaan. Kukaan ei varsinaisesti vaadi uusien koodien käyttöä. Tämän vuoksi erityisesti perusterveydenhuollossa käytetään vanhoja koodeja.
 
 Juha:
-> Jotakin työtä näiden harmonisoimiseksi on jo tehty. **AP: Juha etsii oikean kontaktin, joka tästä tietää tarkemmin.**
+> Jotakin työtä näiden harmonisoimiseksi on jo tehty.
+**AP: Juha etsii oikean kontaktin, joka tästä tietää tarkemmin.**
 
 Mikael:
 > Kuuluuku tähän soveltamisoppaaseen, vai vain Kanta-spesifiseen?
