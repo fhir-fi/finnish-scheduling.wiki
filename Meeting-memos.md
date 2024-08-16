@@ -62,6 +62,7 @@ Arto:
 
 Juha:
 > Jotakin työtä näiden harmonisoimiseksi on jo tehty.
+
 **AP: Juha etsii oikean kontaktin, joka tästä tietää tarkemmin.**
 
 Mikael:
