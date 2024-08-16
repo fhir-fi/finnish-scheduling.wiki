@@ -26,7 +26,18 @@ https://koodistopalvelu.kanta.fi/codeserver/pages/classification-view-page.xhtml
 > 
 > Vanhan FHIR-oppaan mukaista standardin kanssa epäyhteensopivaa koodistoa ei varmastikaan kannata enää käyttää.
 
+Mikael Rinnetmäki:
+> Siirretty pitäisi siis olla peruttu, ja uudessa resurssissa .replaces. Tämä on vasta versiossa 5, mutta voisi käyttää laajennosta tässä.
+https://www.hl7.org/fhir/appointment-definitions.html#Appointment.replaces
 
+Arto, Juha:
+> Aiemmin on myös esitetty vaatimuksia, että resurssin `id` ei saisi vaihtua, vaan samaa Appoinment-resurssia tulisi päivittää.
+
+**=> Ei ole selkeää kantaa siitä, kummalla tavalla ajanvarauksen siirto tulisi hoitaa. Kirjoitetaan soveltamisoppaaseen, että sovellusten tulee varautua molempiin tapoihin.**
+
+**=> Muuten käytetään FHIR-standardin status-koodeja ja pyritään kirjaamaan soveltamisoppaaseen se, kuinka ne vastaavat Koodistopalvelimen koodeja.**
+
+**=> Laitetaan esimerkki myös perumisen syystä.**
 
 ### Rajatut kardinaliteetit
 
@@ -46,6 +57,20 @@ Juha Mykkänen:
 > Termeta-tietomallissa on myös kardinaliteettien viimeisimmät versiot ajanvarausasiakirjan näkökulmasta (en tiedä onko kaikki vielä täsmälleen samoin Kanta FHIR määrittelyssä):
 https://termeta.thl.fi/termeta/document-definitions/e797daf8-d74e-4249-9eea-332b590e8890/definition
 
+Arto:
+> Hilmo ja avohilmo vaativat omien koodiensa käyttöä ja tätä vaaditaan. Kukaan ei varsinaisesti vaadi uusien koodien käyttöä. Tämän vuoksi erityisesti perusterveydenhuollossa käytetään vanhoja koodeja.
+
+Juha:
+> Jotakin työtä näiden harmonisoimiseksi on jo tehty. **AP: Juha etsii oikean kontaktin, joka tästä tietää tarkemmin.**
+
+Mikael:
+> Kuuluuku tähän soveltamisoppaaseen, vai vain Kanta-spesifiseen?
+
+Arto:
+> Tietoja liikutellaan myös esimerkiksi saman toimijan sisällä eri järjestelmien välillä. Näissäkin tapauksissa koodien oletetaan olevan kohdillaan.
+
+**=> Pidetään tässä soveltamisoppaassa sallivammat kardinaliteetit. Pyritään kuvaamaan eri koodien suhteet toisiinsa.**
+
 
 ### Viittaus palvelutapahtumaan
 
@@ -57,7 +82,24 @@ Arto Huusko:
 Juha Mykkänen:
 > Tämä on tärkeä asia pystyä välittämään myös aikojen varauspyyntöjen ja erityisesti varauspyyntöjen vastausten rajapinnoissa. Kanta-määrittelyssä tämä taitaa löytyä provenance resurssista (AppointmentProvenance.ServiceEvent), saattaa olla yksi asioista joihin Mika viittasi Kanta FHIR IG osalta.
 https://simplifier.net/kanta-potilastiedon-arkiston-fhir-r4/appointmentprovenance
- 
+
+Arto:
+> Kanta-kontekstissa, kun kuitenkin lähetetään kokonainen Bundle, Provenance-resurssin käyttö lienee OK. Joissakin muissa käyttötapauksissa Bundlen käyttö tuntuu kuitenkin liian raskaalta.
+> 
+> Ja tässäkin, tietoa liikuttelevat myös toimijan eri tietojärjestelmät keskenään ja tieto palvelutapahtumasta liikkuu järjestelmien välillä. Tämä ei ole ainoastaan Kanta-spesifi ominaisuus ja tämä kuuluu kuvata HL7 Finlandin soveltamisoppaassa.
+
+Mikael Rinnetmäki:
+> Perusprofiileissa palvelutapahtuma kuvataan Encounter-resurssilla. Erottimena `use=official`. Appointment-resurssista ei kyllä ole viittausta Encounter-resurssiin. Tästä on avoin tiketti [129](https://github.com/fhir-fi/finnish-base-profiles/issues/129).
+
+Arto:
+> Meillä on myös käytetty Encounteria, mutta erottimena Identifierin `type`.
+> 
+> Tässä käyttötapauksessa laajennos olisi mieluisin ratkaisu.
+
+**=> Kerrotaan soveltamisoppaassa asia tyylillä "jos palvelutapahtumatunniste välitetään Appointment-resurssin osana, se tehdään näin." Mutta ei velvoiteta siihen, vaan sallitaan muutkin tavat, kuten Provenance-resurssin käyttö.**
+
+**=> Harkitaan perusprofiilien kuvauksen tarkentamista tämän osalta.**
+
 
 ### Tekstiviestiasiointi
 
@@ -66,8 +108,19 @@ Jos aikaa jää tähänkin, keskustellaan siitä, kuinka voidaan merkitä teksti
 Arto Huusko:
 > Kansalaisten asiointia varten on lisätty extensioneita SMS-tietoja varten: puhelinnumero, suostumus. Mahdollistaa muistutuksiin liittyvän ohjauksen hallinnan portaalissa eikä potilastietojärjestelmässä.
 
-
 Juha Mykkänen:
 > SMS on muistutuksen tapa kentässä ([Viestintäkanava-koodisto](https://koodistopalvelu.kanta.fi/codeserver/pages/classification-view-page.xhtml?classificationKey=2004&versionKey=2264)) yhtenä vaihtoehtona (muistutustapana yleisiä myös esim. kirje, koodistossa muitakin joilla omia ”osoitemuotojaan”). Puhelinnumero tai muistutuksen postiosoite eivät ole mukana Kanta kautta välitettävissä tiedoissa, koska ei ole ajanvarausspesifiä vaan yleistä asiointiasiaa ja varauksia hallinnoivien järjestelmien vastuulla (jossa myös puolesta asiointien huomiointi tärkeää), samoin kuin monenkirjavat sähköisen asioinnin suostumukset (ei koske siis pelkästään sitä saako ajanvarausmuistutuksen lähettää tekstarina). Toki numeron tai muun muistutusosoitteen välittäminen voi olla ajanvarauspyyntöjen prosessissa tarpeen, kannattanee ehkä sijoittaa jonnekin missä liikkuu muitakin asiointitietoja (kannattaa huomioida että ei ole aina asiakkaan oma puhelinnumero tai osoite, myös turvakieltokoukerot jne.).
 
+Arto:
+> Tällä hetkellä käytössä olevat järjestelmät käyttävät tuohon laajennuksia.
 
+Mikael Rinnetmäki:
+> Voisiko olla pikemminkin _contained_ Patient-resurssi?
+
+Arto:
+> Kyllä varmaankin.
+
+Juha:
+> Yhteystiedon haltija ei välttämättä ole Patient. Voi olla myös RelatedPerson.
+
+**=> Jatketaan keskustelua tästä.**
