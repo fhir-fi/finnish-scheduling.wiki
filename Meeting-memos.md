@@ -1,5 +1,31 @@
 When we have something to record from our weekly office hours meetings, we record the notes here.
 
+
+
+# September 3, 2024
+
+## Agenda
+
+### Palvelutapahtumaviittaus
+
+Palvelutapahtumasta on nyt tuollainen laajennos: https://build.fhir.org/ig/fhir-fi/finnish-scheduling/StructureDefinition-fi-scheduling-service-event.html. Kommentteja tästä?
+
+### Appointment.status
+
+Ajanvarauksen tilasta on toteutettu sidonta (concept map) FHIR-standardin koodeihin ja takaisin. https://build.fhir.org/ig/fhir-fi/finnish-scheduling/ConceptMap-appointment-status-concept-map.html. Kommentteja tästä?
+
+
+### Esimerkkiskenaariot
+ 
+Mistä kaikista käyttötapauksista kannattaisi luoda esimerkit?
+Vanhemmissa soveltamisoppaissa on eri käyttötapauksia. Pidetäänkö niistä kaikki mukana? Pitäisikö lisätä jotakin?
+ 
+ 
+### Ajanvarauksen näyttäminen ja piilottaminen
+ 
+Otetaanko soveltamisoppaaseen mukaan eri skenaariot, joiden mukaan tietoa ei näytetä kansalaiselle?
+
+
 # August 15, 2024
 
 ## Agenda
