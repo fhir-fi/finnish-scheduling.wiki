@@ -77,6 +77,57 @@ Otetaanko soveltamisoppaaseen mukaan eri skenaariot, joiden mukaan tietoa ei nä
 => Ei ehditty käsitellä kuin vähän.
 
 
+# August 27, 2024
+
+## Agenda
+
+### Halutaako tavata:
+
+- sekä tässä tiistaina että torstaisin, Kela/THL-asiat lähinnä tiistaisin, muut torstaisin
+- vain tiistaisin, mukana myös muiden asiat
+
+=> Pidetään tiistaisin virallisemmat työkokoukset, joille pyritään jakamaan esityslista ja joista pyritään kirjaamaan muistiot.
+Pidetään torstain tapaamiset vapaamuotoisempina.
+
+
+### Tekstiviestiasiointi
+
+Saadaanko lisää syötettä tähän?
+
+Arja Pakari:
+> Ajanvarausta käsittelevä asioija voi olla
+> - ammattilainen
+> - potilas
+> - puolesta asioija
+> - sovellus
+
+> Puolesta asioijasta välitetään vain hetu ja nimi (RelatedPerson-resurssina).
+
+> Yhteyshenkilön nimi ja tyyppi kerrotaan Patient-resurssin `contact`-kentässä.
+
+> Kanta-rajapinnoissa Appointment-resurssille on määritelty `.meta.security`-tag, jolla voi kertoa ajanvarausjärjestelmälle, kenelle tiedon ajanvarauksesta voi näyttää. Ks. profiili [AppointmentAppointment](https://simplifier.net/kanta-potilastiedon-arkiston-fhir-r4/appointmentappointment) (ja sieltä .meta.security).
+
+
+Tero Pekkola:
+> Pohteen OmaOys-palvelussa taitaa olla erikseen suostumus sähköiseen asiointiin ja tekstiviestilupa muistutusten lähettämiseen. Nämä ovat eri asioita joka tapauksessa.
+
+> Eskolla on Consent-resurssi käytössä ainakin joissakin luvitus-asioissa. Perttu Pöyhtäri on penkonut näitä asioita paljon.
+
+> Eskolla se, näytetäänkö ajanvarauksen tieto vanhemmalle, ei näy itse Appointment-resurssissa, vaan asia hoidetaan yleisemmin toisaalla, kaikkien resurssien osalta.
+
+Arja:
+> Myös ajanvaraukselle voidaan antaa tieto siitä, onko jollakin taholla oikeus käsitellä ajanvaraustietoja. Palvelutapahtuman lisäksi. Ajanvarauskohtaisesti. 
+
+> Kanta-rajapinnoissa on käytössä laajennos ajanvarauksille, https://simplifier.net/kanta-potilastiedon-arkiston-fhir-r4/restrictionparent.
+
+Janne Heikkinen:
+> Voisi olla hyötyä ottaa tuollainen laajennos käyttöön yleisemminkin?
+
+### Muuta?
+
+=> Ei.
+
+
 # August 15, 2024
 
 ## Agenda
