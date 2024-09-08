@@ -10,20 +10,71 @@ When we have something to record from our weekly office hours meetings, we recor
 
 Palvelutapahtumasta on nyt tuollainen laajennos: https://build.fhir.org/ig/fhir-fi/finnish-scheduling/StructureDefinition-fi-scheduling-service-event.html. Kommentteja tästä?
 
+Mika Tuomainen:
+> Nyt tietotyypitetty `oid`-muotoiseksi. Kanta-soveltamisoppaassa sallitaan muutkin muodot. Ei kuitenkaan mitään sitä vastaan, että tässä määrätään oid.
+
+Janne Heikkinen:
+> Aiemmissa oli myös `oid`. On tiedossa, että jotkut järjestelmät voivat sisäisesti käyttää jotakin muutakin tuossa (esimerkiksi jos oikea palvelutapahtumatunniste ei syystä tai toisesta ole tiedossa, mutta pitää silti niputtaa resursseja saman palvelutapahtuman alle). Noissa tapauksissa ei kuitenkaan tarvitse noudattaa tätä soveltamisopasta.
+
+=> Pidetään oid.
+
+Mika: 
+> Kannattaisi varmaankin sallia myös muualla kuin ajanvarauksen yhteydessä. Siirretään perusprofiileihin?
+
+Mikael Rinnetmäki, Janne:
+> Näin tehdään.
+
+**=> Siirretään laajennos perusprofiileihin. **
+** Mikael antaa Jannelle riittävät oikeudet siihen repoon.
+
+
 ### Appointment.status
 
 Ajanvarauksen tilasta on toteutettu sidonta (concept map) FHIR-standardin koodeihin ja takaisin. https://build.fhir.org/ig/fhir-fi/finnish-scheduling/ConceptMap-appointment-status-concept-map.html. Kommentteja tästä?
+
+Mika Tuomainen:
+> Juha Mykkäsellä on myös ollut tästä esitys. (Ks. [esitys PH SIG -työpajassa](https://www.hl7.fi/wp-content/uploads/Ajanvaraus-PHSIG-2023-11-v01.pdf), alkaen kalvo 12.)
+
+> Mykkäsen esityksessä koodi `8 Ehdotettu` vastaa yksiselitteisesti FHIR-koodia `pending`. Nyt annettu esitys on monimutkaisempi, koodille on ehdotettu vastaavuudeksi `pending`-koodin lisäksi myös koodia `proposed`.
+> Tämä kannattaa käsitellä THL:n kanssa. 
+
+**=> Varmistetaan THL:n kanta.**
+
+Tero Pekkola:
+> Eskolla on tällä hetkellä käytössä vain neljä koodia Appointment-resurssille:
+> - booked
+> - fulfilled
+> - cancel
+> - no-show
+> 
+> Muut koodistopalvelimen koodit käsitellään pitkälti Encounter-resurssin kautta.
+
+Mika Tuomainen:
+> Kanta käyttää koodeja 3, 4, 6, 7, 8 ja 9.
+
+Mikael Rinnetmäki:
+> Pitäisikö tässä soveltamisoppaassa kuvata myös tuo Eskon tapa, eli kuinka koodeja sovelletaan Appointment- ja Encounter-resurssien yhdistelmällä?
+
+**=> Tero Pekkola pyrkii toimittamaan joitakin esimerkkejä Eskolta.**
+
+Tero Pekkola:
+> Eskolla koodi `pending` on käytössä myös tilanteessa, jossa asiakas on saanut oikeuden varata ajan.
+
+**=> Tero Pekkola toimittaa tästäkin esimerkin ja kenties tekstikuvausta.**
 
 
 ### Esimerkkiskenaariot
  
 Mistä kaikista käyttötapauksista kannattaisi luoda esimerkit?
 Vanhemmissa soveltamisoppaissa on eri käyttötapauksia. Pidetäänkö niistä kaikki mukana? Pitäisikö lisätä jotakin?
- 
- 
+
+=> Ei ehditty käsitellä kunnolla. Vanhasta taitaa puuttua vapaiden aikojen haku.
+
 ### Ajanvarauksen näyttäminen ja piilottaminen
  
 Otetaanko soveltamisoppaaseen mukaan eri skenaariot, joiden mukaan tietoa ei näytetä kansalaiselle?
+
+=> Ei ehditty käsitellä kuin vähän.
 
 
 # August 15, 2024
