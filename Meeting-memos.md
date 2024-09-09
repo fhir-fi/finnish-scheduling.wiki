@@ -1,12 +1,26 @@
 When we have something to record from our weekly office hours meetings, we record the notes here.
 
+# September 10, 2024
 
+## Palvelutapahtumaviittaus
+
+Paketoidaan keskustelu
+
+## Ajanvarauksen näyttäminen ja piilottaminen
+
+Pyritään paketoimaan keskustelu
+
+## Laajennokset
+
+Mitkä kaikki laajennokset pidetään? Entä mitkä pidetään tässä oppaassa, mitkä siirretään kansallisten perusprofiilien puolelle? Mitkä pidetään vain Kanta-palveluiden soveltamisoppaissa?
+
+## Esimerkkiskenaariot
+
+Mistä kaikista käyttötapauksista kannattaisi luoda esimerkit? Vanhemmissa soveltamisoppaissa on eri käyttötapauksia. Pidetäänkö niistä kaikki mukana? Pitäisikö lisätä jotakin?
 
 # September 3, 2024
 
-## Agenda
-
-### Palvelutapahtumaviittaus
+## Palvelutapahtumaviittaus
 
 Palvelutapahtumasta on nyt tuollainen laajennos: https://build.fhir.org/ig/fhir-fi/finnish-scheduling/StructureDefinition-fi-scheduling-service-event.html. Kommentteja tästä?
 
@@ -28,7 +42,7 @@ Mikael Rinnetmäki, Janne:
 ** Mikael antaa Jannelle riittävät oikeudet siihen repoon.
 
 
-### Appointment.status
+## Appointment.status
 
 Ajanvarauksen tilasta on toteutettu sidonta (concept map) FHIR-standardin koodeihin ja takaisin. https://build.fhir.org/ig/fhir-fi/finnish-scheduling/ConceptMap-appointment-status-concept-map.html. Kommentteja tästä?
 
@@ -63,14 +77,14 @@ Tero Pekkola:
 **=> Tero Pekkola toimittaa tästäkin esimerkin ja kenties tekstikuvausta.**
 
 
-### Esimerkkiskenaariot
+## Esimerkkiskenaariot
  
 Mistä kaikista käyttötapauksista kannattaisi luoda esimerkit?
 Vanhemmissa soveltamisoppaissa on eri käyttötapauksia. Pidetäänkö niistä kaikki mukana? Pitäisikö lisätä jotakin?
 
 => Ei ehditty käsitellä kunnolla. Vanhasta taitaa puuttua vapaiden aikojen haku.
 
-### Ajanvarauksen näyttäminen ja piilottaminen
+## Ajanvarauksen näyttäminen ja piilottaminen
  
 Otetaanko soveltamisoppaaseen mukaan eri skenaariot, joiden mukaan tietoa ei näytetä kansalaiselle?
 
@@ -79,9 +93,7 @@ Otetaanko soveltamisoppaaseen mukaan eri skenaariot, joiden mukaan tietoa ei nä
 
 # August 27, 2024
 
-## Agenda
-
-### Halutaako tavata:
+## Halutaako tavata:
 
 - sekä tässä tiistaina että torstaisin, Kela/THL-asiat lähinnä tiistaisin, muut torstaisin
 - vain tiistaisin, mukana myös muiden asiat
@@ -90,7 +102,7 @@ Otetaanko soveltamisoppaaseen mukaan eri skenaariot, joiden mukaan tietoa ei nä
 Pidetään torstain tapaamiset vapaamuotoisempina.
 
 
-### Tekstiviestiasiointi
+## Tekstiviestiasiointi
 
 Saadaanko lisää syötettä tähän?
 
@@ -123,16 +135,14 @@ Arja:
 Janne Heikkinen:
 > Voisi olla hyötyä ottaa tuollainen laajennos käyttöön yleisemminkin?
 
-### Muuta?
+## Muuta?
 
 => Ei.
 
 
 # August 15, 2024
 
-## Agenda
-
-### Appointment.status
+## Appointment.status
 
 Aiemmassa soveltamisoppaassa Appointment.status on määritelty koodeilla
 `suunniteltu | tilattu | varattu | peruttu | siirretty | alkanut | toteutunut | ehdotettu | saapumatta`,
@@ -167,7 +177,7 @@ Arto, Juha:
 
 **=> Laitetaan esimerkki myös perumisen syystä.**
 
-### Rajatut kardinaliteetit
+## Rajatut kardinaliteetit
 
 Aiemmat soveltamisoppaat rajoittavat monien kenttien kardinaliteettia arvosta 0..* muotoon 1..1, eli sallivat vain yhden koodin käytön. Tämä estää monet fiksut käyttötapaukset.
 
@@ -202,7 +212,7 @@ Arto:
 **=> Pidetään tässä soveltamisoppaassa sallivammat kardinaliteetit. Pyritään kuvaamaan eri koodien suhteet toisiinsa.**
 
 
-### Viittaus palvelutapahtumaan
+## Viittaus palvelutapahtumaan
 
 Jos ehditään, keskustellaan siitä, kuinka ajanvarauksesta viitataan palvelutapahtumaan.
 
@@ -231,7 +241,7 @@ Arto:
 **=> Harkitaan perusprofiilien kuvauksen tarkentamista tämän osalta.**
 
 
-### Tekstiviestiasiointi
+## Tekstiviestiasiointi
 
 Jos aikaa jää tähänkin, keskustellaan siitä, kuinka voidaan merkitä tekstiviestiasiointiin tarkoitettu puhelinnumero ja suostumus.
 
