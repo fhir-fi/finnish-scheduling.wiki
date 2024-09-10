@@ -136,6 +136,20 @@ Mikael:
 **=> Janne työstää aiempien soveltamisoppaiden skenaarioiden mukaisesti. Ei oteta koodiesimerkkejä mukaan.
 
 
+
+## Ajanvarauksen tiloista vielä
+
+Juha Mykkänen:
+> Kansallisissa määrittelyissä vastaavuudet menevät eri tavoin.
+> Ehdotettu ja Tilattu määritellään nyt samalla FHIR-koodilla. Olisi selkeämpää, jos olisi yksi yhteen.
+
+> Ehdotus: Proposed = Tilattu.
+
+Mika Tuomainen:
+> Kanta ei juuri prosessoi tätä tietoa, vain siirtää.
+
+**=> Vaatii vielä laajempaa keskustelua.**
+
 # September 3, 2024
 
 ## Palvelutapahtumaviittaus
