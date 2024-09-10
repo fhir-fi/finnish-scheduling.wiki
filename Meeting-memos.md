@@ -4,11 +4,35 @@ When we have something to record from our weekly office hours meetings, we recor
 
 ## Palvelutapahtumaviittaus
 
-Paketoidaan keskustelu
+Paketoidaan keskustelu.
+
+- Pelkkä oid-viittaus, ei resurssia. (Olisi myös mahdollista laittaa Encounter identifier...)
+- Julkaistaan perusprofiilien puolella, niin on laajemminkin käytettävissä.
 
 ## Ajanvarauksen näyttäminen ja piilottaminen
 
-Pyritään paketoimaan keskustelu
+Pyritään paketoimaan keskustelu.
+
+Napataan Kanta-speksien määrittelyistä olennaiset osat tähän soveltamisoppaaseen (tai perusprofiileihin)?
+
+Mika Tuomainen:
+> Kannattaa huomata, että Kanta-kontekstissa asioita määritellään eri paikoissa (Appointment, Provenance, ...). Puolesta asiointi, alaikäisen tiedot, viivästetty näyttö, ...
+
+Juha Mykkänen:
+> On myös kokonaan piilotettuja ammattilaisten välisiä asioita. Näitä ei olla huomioitu Kanta-kontekstissa, koska eivät liiku siellä.
+
+> On myös erityistapauksia, joissa potilaalle ei kerrota tietoja, mutta "saattajalle" kerrotaan.
+
+Janne Heikkinen:
+> "Dokumentoivat ajanvaraukset" on tuttu konsepti.
+
+Mikael Rinnetmäki:
+> Tarvitseeko tuoda tähän määrittelyyn?
+
+Janne:
+> Voisi olla perusteltua, jos nuo muutkin tuodaan.
+
+**=> Janne tekee tästä ehdotuksen.**
 
 ## Laajennokset
 
@@ -48,9 +72,69 @@ Kanta:
 - RestrictionParent
 - ServiceNeed
 
+Mika Tuomainen:
+> Lähtökohtaisesti kaikki Kanta-soveltamisoppaasta löytyvät laajennokset ovat olleet tarpeen. 
+
+Mikael Rinnetmäki:
+> Ovatko kaikki oikeasti tarpeen?
+
+Mika:
+> Kyllä on käyty läpi. Arja Pakari tietää paremmin.
+
+Mikael:
+> ParentAppointment ja ChildAppointment?
+
+Juha Mykkänen:
+> Vain pääajanvarauksesta aliajanvarauksiin päin. Eli ChildAppointment on relevantti, ParentAppointment ei.
+
+Mikael:
+> Voiko Extension-päätteen ottaa pois?
+
+Mika:
+> Voi olla työlästä. Toisaalta vielä voi olla mahdollista tehdä peliliikkeitä.
+> Nimen voi muuttaa, urli ei mielellään.
+
+Mikael:
+> Voiko esim. http-urlin vaihtaa https-urliksi?
+
+Juha:
+> Tietysti yhtenäinen käytäntö HL7 Finlandin sisällä olisi kiva. Vähintäänkin saman soveltamisoppaan sisällä pitäisi olla johdonmukainen.
+
+=> Keskustellaan ainakin vielä CGI:n kanssa kuinka työläiksi muutokset koetaan. Ja Arjan kanssa laajennosten tarpeellisuudesta.
+
+
 ## Esimerkkiskenaariot
 
 Mistä kaikista käyttötapauksista kannattaisi luoda esimerkit? Vanhemmissa soveltamisoppaissa on eri käyttötapauksia. Pidetäänkö niistä kaikki mukana? Pitäisikö lisätä jotakin?
+
+Juha Mykkänen:
+> Nopeasti katsottuna olennaiset käyttötapaukset näyttäisivät olevan kuvattuina.
+
+> Update/Reschedule on aiemmin herättänyt keskustelua.
+
+> Update on joka tapauksessa laajempi käyttötapaus. Ajanvaraus voi päivittyä muutenkin kuin siirtyä.
+
+Tero Pekkola:
+> Ajanvarauksen "lukitseminen" on yksi mahdollisuus. 
+> Puolesta asioiminen toinen.
+
+Janne Heikkinen:
+> Koodiesimerkit?
+
+Mikael Rinnetmäki:
+> Ehkä http-kutsuina ja FHIR-resursseina, mutta ei välttämättä java- tai javascript-koodina?
+
+Janne, Juha:
+> Samoilla linjoilla. Kielet ja kirjastot kehittyvät ja muuttuvat.
+
+Janne:
+> Kannattaisiko kuvata joitakin järjestelmien erityispiirteitä?
+
+Mikael:
+> Ehkä esimerkkien kautta?
+
+**=> Janne työstää aiempien soveltamisoppaiden skenaarioiden mukaisesti. Ei oteta koodiesimerkkejä mukaan.
+
 
 # September 3, 2024
 
