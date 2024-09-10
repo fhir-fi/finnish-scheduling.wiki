@@ -13,29 +13,29 @@ Pyritään paketoimaan keskustelu
 ## Laajennokset
 
 Mitkä kaikki laajennokset pidetään? Entä mitkä pidetään tässä oppaassa, mitkä siirretään kansallisten perusprofiilien puolelle? Mitkä pidetään vain Kanta-palveluiden soveltamisoppaissa?
-- AdditionalInformationURLExtension
-- AppointmentMutabilityExtension
-- CareGuaranteeExtension
-- CareplanIdentifierExtension
-- ChildAppointment
-- CustomerJourneyExtension
-- HomeMunicipalityExtension: https://hl7.fi/fhir/finnish-base-profiles/StructureDefinition-municipality-code.html
-- MiscAppointmentDataExtension
-- NotificationInfoExtension
-- NotificationMediumExtension
-- ParentAppointment
-- PatientInstructionURLExtension
-- PractitionerGenderExtension
-- QueueNoExtension
-- ReferralIdExtension
-- RequestedServiceExtension
-- ResourceCalendarExtension
-- SelfServiceExtension
-- ~~ServiceEventExtension~~
+- AdditionalInformationURLExtension (FinnishScheduling)
+- AppointmentMutabilityExtension (FinnishAppointment)
+- CareGuaranteeExtension (FinnishScheduling)
+- CareplanIdentifierExtension (FinnishScheduling)
+- ChildAppointment (FinnishAppointment)
+- CustomerJourneyExtension (FinnishScheduling)
+- HomeMunicipalityExtension (FinnishScheduling, FinnishAppointment): https://hl7.fi/fhir/finnish-base-profiles/StructureDefinition-municipality-code.html
+- MiscAppointmentDataExtension (FinnishScheduling)
+- NotificationInfoExtension (FinnishAppointment)
+- NotificationMediumExtension (FinnishScheduling)
+- ParentAppointment (FinnishScheduling, FinnishAppointment)
+- PatientInstructionURLExtension (FinnishScheduling, FinnishAppointment)
+- PractitionerGenderExtension (FinnishScheduling)
+- QueueNoExtension (FinnishScheduling)
+- ReferralIdExtension (FinnishScheduling)
+- RequestedServiceExtension (FinnishScheduling)
+- ResourceCalendarExtension (FinnishScheduling)
+- SelfServiceExtension (FinnishScheduling)
+- ~~ServiceEventExtension (FinnishScheduling)~~
 - ServiceEvent: perusprofiileihin
-- TicketNoExtension
-- TopicIdExtension
-- VisibleToCustodianExtension
+- TicketNoExtension (FinnishScheduling)
+- TopicIdExtension (FinnishScheduling)
+- VisibleToCustodianExtension (FinnishScheduling)
 
 ## Esimerkkiskenaariot
 
