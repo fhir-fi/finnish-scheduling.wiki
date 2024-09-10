@@ -28,7 +28,7 @@ Mitkä kaikki laajennokset pidetään? Entä mitkä pidetään tässä oppaassa,
 - PractitionerGenderExtension (FinnishScheduling)
 - QueueNoExtension (FinnishScheduling)
 - ReferralIdExtension (FinnishScheduling)
-- RequestedServiceExtension (FinnishScheduling): .serviceCategory, .serviceType, .specialty, .appointmentType, .reasonCode, .reasonReference, .description, .supportingInformation, .comment, ...
+- RequestedServiceExtension (FinnishScheduling): .serviceCategory, **.serviceType**, .specialty, .appointmentType, .reasonCode, .reasonReference, .description, .supportingInformation, .comment, ...
 - ResourceCalendarExtension (FinnishScheduling)
 - SelfServiceExtension (FinnishScheduling)
 - ~~ServiceEventExtension (FinnishScheduling)~~
