@@ -13,29 +13,29 @@ Pyritään paketoimaan keskustelu
 ## Laajennokset
 
 Mitkä kaikki laajennokset pidetään? Entä mitkä pidetään tässä oppaassa, mitkä siirretään kansallisten perusprofiilien puolelle? Mitkä pidetään vain Kanta-palveluiden soveltamisoppaissa?
-- ParentAppointment
-- ChildAppointment
-- MiscAppointmentDataExtension
-- NotificationInfoExtension
 - AdditionalInformationURLExtension
 - AppointmentMutabilityExtension
 - CareGuaranteeExtension
 - CareplanIdentifierExtension
+- ChildAppointment
 - CustomerJourneyExtension
 - HomeMunicipalityExtension: https://hl7.fi/fhir/finnish-base-profiles/StructureDefinition-municipality-code.html
+- MiscAppointmentDataExtension
+- NotificationInfoExtension
 - NotificationMediumExtension
+- ParentAppointment
+- PatientInstructionURLExtension
 - PractitionerGenderExtension
 - QueueNoExtension
 - ReferralIdExtension
 - RequestedServiceExtension
 - ResourceCalendarExtension
 - SelfServiceExtension
-- ServiceEventExtension: perusprofiileihin
+- ~~ServiceEventExtension~~
+- ServiceEvent: perusprofiileihin
 - TicketNoExtension
 - TopicIdExtension
 - VisibleToCustodianExtension
-- PatientInstructionURLExtension
-
 
 ## Esimerkkiskenaariot
 
