@@ -1,5 +1,21 @@
 When we have something to record from our weekly office hours meetings, we record the notes here.
 
+# September 17, 2024
+
+## Laajennokset
+
+Mitkä kaikki laajennokset pidetään? Entä mitkä pidetään tässä oppaassa, mitkä siirretään kansallisten perusprofiilien puolelle? Mitkä pidetään vain Kanta-palveluiden soveltamisoppaissa?
+
+Arja Pakari?
+
+## Ajanvarauksen tiloista vielä
+
+Proposed on nyt Tilattu (ja toisin päin).  Mutta Alkanut ja arrived eivät oikein sovi yhteen. Jos tavoitteena olisi tosiaan saada aikaan yksi-yhteen-vastaavuus koodien välille, taitaa mennä kohtuuttoman vaativaksi. Lähinnä koska FHIR käyttää tapaamisen aikaiseen seurantaan Encounter-resurssin tilaa. Onko parempi jättää sekä Ajanvarauksen tilan koodi 6 Alkanut että Appointment status arrived kokonaan mäppäämättä? Pitäsikö koodille Alkanut lisätä jokin laajennos?
+
+Mikä on käsitteiden “tapahtuman alkaminen” ja “palvelun käynnistyminen” ero? Pitäisikö tätä selventää soveltamisoppaassa?
+(Alkanut: ajanvaraukseen liittyvä tapahtuma on alkanut ja on käynnissä parhaillaan. Toteutunut: ajanvarauksen kohteena ollut palvelu on käynnistynyt tai toteutunut.)
+
+
 # September 10, 2024
 
 ## Palvelutapahtumaviittaus
