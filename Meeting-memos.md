@@ -6,7 +6,20 @@ When we have something to record from our weekly office hours meetings, we recor
 
 Mitkä kaikki laajennokset pidetään? Entä mitkä pidetään tässä oppaassa, mitkä siirretään kansallisten perusprofiilien puolelle? Mitkä pidetään vain Kanta-palveluiden soveltamisoppaissa?
 
-Arja Pakari?
+Arja Pakari Kelalta asiantuntijana. Käytiin läpi laajennokset, joita Kanta-palveluissa käytetään ja myös ne, joita voitaisiin käyttää, jos kansallisiin määrityksiin tehtäisiin muutoksia.
+
+> MiscAppointmentDataExtension. Tämä on alunperin luotu tietoalkiolle, joka on sittemmin poistettu tietomallista. Kela on luonut oman laajennoksen uudelle tietoalkiolle lisätiedosta. Tätä voisi ehkä uudelleenkäyttää siihen. Olisiko ServiceAdditionalInformation kuitenkin parempi nimi? Ilman URL-osaa, koska saattaa olla muutakin kuin linkki?
+
+> RequestedServiceExtension. Tämän kontekstia pitäisi laajentaa. Käytetään viittaamaan HealthcareService-resurssiin.
+
+> Voisiko HealthcareService.type-kenttää käyttää "sisältötarkenteen" ilmaisemiseen?
+
+> ResourceCalendarExtension. Kela on muokannut tätä, lisännyt tuen ammatille.
+
+> ServiceEvent. Tämä on jo sovittu siirrettäväksi perusprofiilien puolelle, kontekstina kaikki resurssityypit, joissa ei ole Encounter-viittausta.
+
+> NotificationInfoExtension. Janne on kuullut, että tälle tarve on tullut CGI:ltä. Pyydetään Arto seuraavan viikon tapaamiseen.
+
 
 ## Ajanvarauksen tiloista vielä
 
@@ -14,6 +27,8 @@ Proposed on nyt Tilattu (ja toisin päin).  Mutta Alkanut ja arrived eivät oike
 
 Mikä on käsitteiden “tapahtuman alkaminen” ja “palvelun käynnistyminen” ero? Pitäisikö tätä selventää soveltamisoppaassa?
 (Alkanut: ajanvaraukseen liittyvä tapahtuma on alkanut ja on käynnissä parhaillaan. Toteutunut: ajanvarauksen kohteena ollut palvelu on käynnistynyt tai toteutunut.)
+
+=> Tämänhetkinen tapa on väärä. Jätetään ennemmin mäppäämättä koodit, joille ei oikeaa sidosta löydy.
 
 
 # September 10, 2024
