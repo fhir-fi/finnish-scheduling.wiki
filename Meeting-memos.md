@@ -1,5 +1,12 @@
 When we have something to record from our weekly office hours meetings, we record the notes here.
 
+# September 24, 2024
+
+## Laajennokset CGI:n osalta
+
+## Janne siirtyy muihin hommiin?
+
+
 # September 17, 2024
 
 ## Laajennokset
