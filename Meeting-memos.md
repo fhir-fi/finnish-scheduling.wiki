@@ -4,6 +4,61 @@ When we have something to record from our weekly office hours meetings, we recor
 
 ## Laajennokset CGI:n osalta
 
+Mitkä kaikki laajennokset pidetään? Entä mitkä pidetään tässä oppaassa, mitkä siirretään kansallisten perusprofiilien puolelle? Mitkä pidetään vain Kanta-palveluiden soveltamisoppaissa?
+- AdditionalInformationURLExtension (FinnishScheduling)
+- AppointmentMutabilityExtension (FinnishAppointment) (X)
+- CareGuaranteeExtension (FinnishScheduling)
+- CareplanIdentifierExtension (FinnishScheduling)
+- ChildAppointment (FinnishAppointment)
+- CustomerJourneyExtension (FinnishScheduling)
+- HomeMunicipalityExtension (FinnishScheduling, FinnishAppointment): https://hl7.fi/fhir/finnish-base-profiles/StructureDefinition-municipality-code.html
+- MiscAppointmentDataExtension (FinnishScheduling)
+- NotificationInfoExtension (FinnishAppointment)
+- NotificationMediumExtension (FinnishScheduling)
+- ParentAppointment (FinnishScheduling, FinnishAppointment)
+- PatientInstructionURLExtension (FinnishScheduling, FinnishAppointment)
+- PractitionerGenderExtension (FinnishScheduling)
+- QueueNoExtension (FinnishScheduling)
+- ReferralIdExtension (FinnishScheduling)
+- RequestedServiceExtension (FinnishScheduling): .serviceCategory, **.serviceType**, .specialty, .appointmentType, .reasonCode, .reasonReference, .description, .supportingInformation, .comment, ...
+- ResourceCalendarExtension (FinnishScheduling)
+- SelfServiceExtension (FinnishScheduling)
+- ~~ServiceEventExtension (FinnishScheduling)~~
+- ServiceEvent: perusprofiileihin (X)
+- TicketNoExtension (FinnishScheduling)
+- TopicIdExtension (FinnishScheduling)
+- VisibleToCustodianExtension (FinnishScheduling)
+
+Kanta:
+- AppointmentType
+- DetailedContent
+- Jatkohoidon tai palveluprosessin lisätiedot
+- ReleaseDateForPatientViewing
+- RemoteServiceURL
+- RequestedService
+- ResourceCalendar
+- RestrictionParent
+- ServiceNeed
+
+CGI
+- Last mutability date
+- Cancellability
+- Reschedulable
+- SMS reminder
+- SMS reminder phone number
+- SMS reminder consent
+- SMS reminder consent conditional
+- Care evaluation result
+
+Arto Huusko:
+> Periaatteessa ihan OK olla eri soveltamisoppaat Kanta-kontekstissa ja varsinaisessa aikojen varaamisessa.
+
+
+## Ajanvarauksen tilat
+
+CGI:llä cancelled, noshow, fulfilled, arrived, booked. Seurataanko tapaamisen alkamista ja päättymistä erikseen?
+
+
 ## Janne siirtyy muihin hommiin?
 
 
