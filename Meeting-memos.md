@@ -6,12 +6,12 @@ When we have something to record from our weekly office hours meetings, we recor
 
 Mitkä kaikki laajennokset pidetään? Entä mitkä pidetään tässä oppaassa, mitkä siirretään kansallisten perusprofiilien puolelle? Mitkä pidetään vain Kanta-palveluiden soveltamisoppaissa?
 - AdditionalInformationURLExtension (FinnishScheduling)
-- AppointmentMutabilityExtension (FinnishAppointment) (X)
+- **AppointmentMutabilityExtension (FinnishAppointment)**
 - CareGuaranteeExtension (FinnishScheduling)
 - CareplanIdentifierExtension (FinnishScheduling)
 - ChildAppointment (FinnishAppointment)
 - CustomerJourneyExtension (FinnishScheduling)
-- HomeMunicipalityExtension (FinnishScheduling, FinnishAppointment): https://hl7.fi/fhir/finnish-base-profiles/StructureDefinition-municipality-code.html
+- **HomeMunicipalityExtension** (FinnishScheduling, FinnishAppointment): https://hl7.fi/fhir/finnish-base-profiles/StructureDefinition-municipality-code.html
 - MiscAppointmentDataExtension (FinnishScheduling)
 - NotificationInfoExtension (FinnishAppointment)
 - NotificationMediumExtension (FinnishScheduling)
@@ -20,7 +20,7 @@ Mitkä kaikki laajennokset pidetään? Entä mitkä pidetään tässä oppaassa,
 - PractitionerGenderExtension (FinnishScheduling)
 - QueueNoExtension (FinnishScheduling)
 - ReferralIdExtension (FinnishScheduling)
-- RequestedServiceExtension (FinnishScheduling): .serviceCategory, **.serviceType**, .specialty, .appointmentType, .reasonCode, .reasonReference, .description, .supportingInformation, .comment, ...
+- RequestedServiceExtension (FinnishScheduling): .serviceCategory, .serviceType, .specialty, .appointmentType, .reasonCode, .reasonReference, .description, .supportingInformation, .comment, ...
 - ResourceCalendarExtension (FinnishScheduling)
 - SelfServiceExtension (FinnishScheduling)
 - ~~ServiceEventExtension (FinnishScheduling)~~
