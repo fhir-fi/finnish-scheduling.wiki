@@ -1,5 +1,13 @@
 When we have something to record from our weekly office hours meetings, we record the notes here.
 
+# October 8, 2024
+
+No meeting. Project is on hold.
+
+# October 1, 2024
+
+No meeting. Project is on hold.
+
 # September 24, 2024
 
 ## Laajennokset CGI:n osalta
