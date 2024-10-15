@@ -1,5 +1,9 @@
 When we have something to record from our weekly office hours meetings, we record the notes here.
 
+# October 15, 2024
+
+No meeting. Project is on hold.
+
 # October 8, 2024
 
 No meeting. Project is on hold.
