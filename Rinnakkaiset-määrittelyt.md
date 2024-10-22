@@ -11,7 +11,10 @@ Kansallisten perusprofiilien työstön jälkeen alkuvuodesta 2023 oli selkeää,
 * Kela ja THL olivat alkamassa työstämään ajanvarausasiakirjan tallennusta Kantaan.
 * Myös muilla toimijoilla oli toiveita ajanvarauksen soveltamisoppaiden suhteen, esimerkiksi kuinka saadaan ajanvaraustiedon osaksi riittävä määrä esitietoja ja toisaalta kuinka selvitetään tarkemmin mitä ajanvaraus koskee.
 
-Omasta mielestäni olisi ollut ihanteellista, että näihin kaikkiin tarpeisiin oltaisiin voitu vastata yhdessä yhteistyöhankkeessa. Ehdotimme ensin mallia, jossa Kela ja THL osallistuisivat aktiivisesti HL7 Finlandin hankkeeseen ja sitten mallia, jossa Kanta-työtä avattaisiin laajemmin HL7 Finlandin osallistujille. Kumpikaan ei kuitenkaan Kelan puolesta onnistunut. Ehdotusta pidettiin kyllä hyvänä ja siitä on kuulemma keskusteltu Kanta-palveluissa ja tullaan keskustelemaan lisää.
+Olisi ollut ihanteellista, että näihin kaikkiin tarpeisiin oltaisiin voitu vastata yhdessä yhteistyöhankkeessa. Ehdotimme ensin mallia, jossa Kela ja THL osallistuisivat aktiivisesti HL7 Finlandin hankkeeseen ja sitten mallia, jossa Kanta-työtä avattaisiin laajemmin HL7 Finlandin osallistujille. Kumpikaan ei kuitenkaan Kelan puolesta onnistunut. Ehdotusta pidettiin kyllä hyvänä ja siitä on kuulemma keskusteltu Kanta-palveluissa ja tullaan keskustelemaan lisää.
+
+Kela ja THL ovat kyllä osallistuneet aktiivisesti myös HL7 Finlandin soveltamisoppaan työstöön ja Kelan soveltamisoppaatkin ovat olleet työstävaiheessa avoimia. Kaikkia aikatauluja ei kuitenkaan olla saatu sopimaan yhteen eikä myöskään ole täyttä selvyyttä siitä, missä esimerkiksi laajennosten määrittelyt julkaistaan.
+
 
 # Nykytilanne
 
